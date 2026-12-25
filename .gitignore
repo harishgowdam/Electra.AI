@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.qodo/
+.vscode/
+.idea/
+OpenJDK-24/
+.ipynb_checkpoints/
+Notebooks/output*
+Datasets/electrical_*.csv
+Datasets/electricity_*.csv
